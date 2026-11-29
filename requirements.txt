@@ -1,0 +1,3 @@
+mpmath>=1.3
+# optional, for speed:
+# gmpy2>=2.1
